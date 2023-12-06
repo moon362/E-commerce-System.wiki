@@ -1,6 +1,6 @@
 
-Shreya Nag Riya (SNR)-338
-Umme Faria Moon(UFM)-362
-Ajoy Sarkar(AS)-384
-MD Minhaj Uddin(MU)-368
+Shreya Nag Riya (SNR)-338<br>
+Umme Faria Moon(UFM)-362<br>
+Ajoy Sarkar(AS)-384<br>
+MD Minhaj Uddin(MU)-368<br>
 Md Ahsan Habib Rasel(AHR)-367
