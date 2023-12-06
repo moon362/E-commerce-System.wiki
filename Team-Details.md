@@ -1,4 +1,4 @@
-
+![JU CSE ](https://www.judsaa.org/fosociety/client/images/ju_cse_alumni.png)
 Shreya Nag Riya (SNR)-338<br>
 Umme Faria Moon(UFM)-362<br>
 Ajoy Sarkar(AS)-384<br>
