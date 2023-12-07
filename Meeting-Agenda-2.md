@@ -15,6 +15,4 @@ Information Updates/Reminders
 * Decision about the coding standard.
 * Decision about Software Requirements Specification(SRS).
 
-============================================
-
 
