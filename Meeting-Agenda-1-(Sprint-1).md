@@ -8,7 +8,8 @@ Information Updates/Reminders
 * Project setup and Assign project tasks
 
 
-**Decisions Needed**
+Decisions Needed
+============================================
 * Decision about "As a user what the user will expect from the project"
 * Decision about "How to setup the project"
 
