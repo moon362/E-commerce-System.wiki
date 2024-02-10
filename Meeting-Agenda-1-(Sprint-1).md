@@ -16,7 +16,7 @@ General Items
 ============================================
 1. **MU**-Frontend setup
 2. **AHR**-Backend setup
-3.**UFM**-Login (UI)
-4.**SNR**-Add to cart(UI)
-5.**AS**-Admin DashBoard(UI)
+3. **UFM**-Login (UI)
+4. **SNR**-Add to cart(UI)
+5. **AS**-Admin DashBoard(UI)
 
