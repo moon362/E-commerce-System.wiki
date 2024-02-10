@@ -9,8 +9,8 @@ Information Updates/Reminders
 
 
 **Decisions Needed**
-*Decision about "As a user what the user will expect from the project"
-*Decision about "How to setup the project"
+* Decision about "As a user what the user will expect from the project"
+* Decision about "How to setup the project"
 
 General Items
 ============================================
