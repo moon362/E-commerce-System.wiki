@@ -12,7 +12,7 @@
 | Action                     | Allocated Team Member(s)   | Deadline                |
 | -------------------------- | -------------------------- | ----------------------- |
 | Order views  | Moon(UFM)| 13-02-2024           |
-| Buser views      |Rasel(AHR)           | 13-02-2024             |
+| user views      |Rasel(AHR)           | 13-02-2024             |
 | Urls for every view         |Riya(SNR)| 13-02-2024                |
 | serializers and signlans |ajoy(AJ)| 13-02-2024   |
 | Product views | Minhaj(MU)| 13-02-2024   |
