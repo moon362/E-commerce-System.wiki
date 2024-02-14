@@ -6,7 +6,7 @@
 
 **Scrum Summary**
 ===============
-start the backend development partially done todays tasks.
+starting of the backend development partially done todays tasks.
 
 **Daily task Progress:**
 1. **MU**-Product views
