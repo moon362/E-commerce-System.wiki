@@ -13,9 +13,9 @@
 
 | Action                     | Allocated Team Member(s)   | Deadline                |
 | -------------------------- | -------------------------- | ----------------------- |
-| Login Page  | Moon(UFM)| 11-02-2024           |
+| Header component  | Moon(UFM)| 11-02-2024           |
 | BackEnd setup      |Rasel(AHR)           | 11-02-2024             |
-| Add to cart ui         |Riya(SNR)| 11-02-2024                |
-| Admin Dashboard ui |ajoy(AJ)| 11-02-2024   |
+| Product Carousel     |Riya(SNR)| 11-02-2024                |
+| Login Screen |ajoy(AJ)| 11-02-2024   |
 | FrontEnd setup | Minhaj(MU)| 11-02-2024   |
 ---------------------------------
