@@ -10,6 +10,6 @@
 **Daily task Progress:**
 1. **MU**-Frontend setup need to be completed
 2. **AHR**-Backend setup need to be completed
-3. **UFM**-Login (UI) need to be completed
-4. **SNR**-Add to cart(UI) need to be completed
-5. **AS**-Admin DashBoard(UI) need to be completed
+3. **UFM**-Header component (UI) need to be completed
+4. **SNR**-Product Carousel (UI) need to be completed
+5. **AS**- Login Screen (UI) need to be completed
