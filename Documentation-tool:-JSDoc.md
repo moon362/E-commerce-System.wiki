@@ -24,6 +24,5 @@ Follow the steps to install JSDoc(Link Given):
 ## Usage of JSDoc
 Watch the YouTube video below to understand how to create documentation from your source code using the "JSDoc" documentation tool. (Link Given):
 - [Video Link: Using JSDoc](Using%20JSDoc)
-- [Blog Page: Using JSDoc](Using%20JSDoc)
 
 
