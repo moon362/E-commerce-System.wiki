@@ -19,7 +19,7 @@ JSDoc is an API documentation generator for JavaScript, similar to Javadoc or ph
 ## Installation Process
 Follow the steps to install JSDoc(Link Given):
 - [Video Link: Watch the video for Installation](https://www.youtube.com/watch?v=oH_-6TyxVhI)
-- [GitHub Page: Installation](Installation)
+- [GitHub Page: Installation](installation)
 
 ## Usage of JSDoc
 Watch the YouTube video below to understand how to create documentation from your source code using the "JSDoc" documentation tool. (Link Given):
