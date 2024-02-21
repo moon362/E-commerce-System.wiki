@@ -15,7 +15,7 @@
 * actively resolving.
 
 ## Plan for Next 24 Hours:
-## Complete PriorityProduct.
-## finalize CI documentation.
-## address integration issues.
-## advance ShippingProcess coding.
+* Complete PriorityProduct.
+* finalize CI documentation.
+* address integration issues.
+* advance ShippingProcess coding.
