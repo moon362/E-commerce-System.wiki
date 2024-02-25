@@ -3,7 +3,7 @@
 * Highlighted any challenges faced by team members.
 
 
-## Impediments:
+## Implements:
 * Shared any obstacles hindering progress.
 * Discussed potential solutions or needed support.
 
