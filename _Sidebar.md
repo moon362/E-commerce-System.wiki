@@ -14,3 +14,8 @@
 <a href="https://github.com/moon362/E-commerce-System/blob/main/resources/codingStanderd.pdf">
   <img src="https://st4.depositphotos.com/2274151/41134/v/450/depositphotos_411346718-stock-illustration-check-out-button-rounded-sign.jpg" alt="AGPL License" width="150">
 </a>
+4.MVC pattern <br>
+
+<a href="https://github.com/moon362/E-commerce-System/blob/main/resources/MVC%20pattern%20for%20E-commerce%20System.pdf">
+  <img src="https://st4.depositphotos.com/2274151/41134/v/450/depositphotos_411346718-stock-illustration-check-out-button-rounded-sign.jpg" alt="AGPL License" width="150">
+</a>
